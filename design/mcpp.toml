@@ -23,3 +23,7 @@ size  = "1200x1200"
 [package.metadata.openmui.scripts]
 main = "app/main.ts"
 
+# The runtime it runs on, as data (omui-launch): the specification its scripts are written against.
+[package.metadata.openmui.runtime]
+openmui = "0.4"
+
